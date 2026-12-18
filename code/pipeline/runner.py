@@ -63,7 +63,7 @@ SELECTED_JOBS = [
 # Storage Location on NAS: use link to NAS at Reckenholz (Z:), not cached at Changins (Y:)!
 NAS_PATH = Path(f"Z:/drone/DERIS/RE/{SELECTED_TRIAL.value}/hypSpec")
 # Processing Folder on Drone Station
-LOCAL_PROCESSING_FOLDER = Path("E:/mjolnir_processing") 
+LOCAL_PROCESSING_FOLDER = Path("E:/mjolnir_processing")
 
 if __name__ == "__main__":
     print(f"Starting Pipeline for jobs: {SELECTED_JOBS}")
